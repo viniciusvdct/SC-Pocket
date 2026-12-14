@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "presetName": "ROCK BASE2",
+  "ampMode": "Normal",
+  "presetVolume": 65,
+  "presetBpm": 120,
+  "modules": {
+    "NR":  {"enabled": true,  "effect": "Gate",        "parameters": {"THRE": 14}},
+    "FX1": {"enabled": false, "effect": "Boost",       "parameters": {"Gain": 20, "+3dB": 1, "Bright": 1}},
+    "DRV": {"enabled": true,  "effect": "Scream",      "parameters": {"Gain": 0, "Tone": 55, "Vol": 50}},
+    "AMP": {"enabled": true,  "effect": "Bog XT V",    "parameters": {"Gain": 40, "Pres": 55, "Vol": 50, "Bass": 34, "Middle": 50, "Treble": 50}},
+    "IR":  {"enabled": true,  "effect": "BritGN 4x12", "parameters": {"Vol": 50}},
+    "EQ":  {"enabled": true,  "effect": "GT EQ 1",     "parameters": {"125Hz": 0, "400Hz": -10, "800Hz": -4, "1.6kHz": 0, "4kHz": 8, "Vol": 50}},
+    "FX2": {"enabled": false, "effect": "A-Chorus",    "parameters": {"Depth": 40, "Rate": 0.8, "Tone": 50, "Sync": 0, "Stereo": 0}},
+    "DLY": {"enabled": true,  "effect": "Analog",      "parameters": {"Mix": 13, "Time": 375, "F.Back": 30, "Sync": 0, "Trail": 1, "Tone": -10, "Duck": 30, "Trails": 1}},
+    "RVB": {"enabled": true,  "effect": "Plate 2",     "parameters": {"Mix": 18, "Decay": 50, "Damp": 50, "High Cut": 0, "Low Cut": 55, "Trails": 1}}
+  },
+  "signalChain": ["NR", "FX1", "DRV", "AMP", "IR", "EQ", "FX2", "DLY", "RVB"],
+  "footswitch": {"fs1": 2, "fs2": 0},
+  "device": "pocketMaster",
+  "fw": "CFW1.5.1",
+  "schema": 2,
+  "scenes": {
+    "DRV": {"enabled": true, "SC1": {}, "SC2": {}, "onOff": {"SC2": false}},
+    "AMP": {"enabled": true, "SC1": {"Gain": 50, "Middle": 60}, "SC2": {"Gain": 20}},
+    "EQ":  {"enabled": true, "SC1": {"800Hz": 6}, "SC2": {}},
+    "FX2": {"enabled": true, "SC1": {}, "SC2": {}, "onOff": {"SC2": true}},
+    "DLY": {"enabled": true, "SC1": {"Mix": 22, "F.Back": 35}, "SC2": {"Mix": 18}},
+    "RVB": {"enabled": true, "SC1": {"Mix": 22}, "SC2": {"Mix": 25}}
+  },
+  "midiPedals": {}
+}
