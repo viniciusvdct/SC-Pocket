@@ -1,0 +1,123 @@
+{
+  "version": "1.0",
+  "presetName": "GTA6 FUZZ",
+  "ampMode": "Normal",
+  "presetVolume": 55,
+  "presetBpm": 120,
+  "modules": {
+    "NR": {
+      "enabled": true,
+      "effect": "Gate",
+      "parameters": {
+        "THRE": 14
+      }
+    },
+    "FX1": {
+      "enabled": true,
+      "effect": "COMP 2",
+      "parameters": {
+        "Sustain": 38,
+        "Attack": 45,
+        "Vol": 50,
+        "Clip": 10
+      }
+    },
+    "DRV": {
+      "enabled": true,
+      "effect": "Grey Fuzz",
+      "parameters": {
+        "Fuzz": 95,
+        "Vol": 50
+      }
+    },
+    "AMP": {
+      "enabled": true,
+      "effect": "Dark Twin",
+      "parameters": {
+        "Gain": 20,
+        "Vol": 60,
+        "Bass": 45,
+        "Middle": 65,
+        "Treble": 45,
+        "Bright": 0
+      }
+    },
+    "IR": {
+      "enabled": true,
+      "effect": "BritGN 4x12",
+      "parameters": {
+        "Vol": 50
+      }
+    },
+    "EQ": {
+      "enabled": true,
+      "effect": "GT EQ 1",
+      "parameters": {
+        "125Hz": -3,
+        "400Hz": 0,
+        "800Hz": 3,
+        "1.6kHz": 5,
+        "4kHz": -4,
+        "Vol": 50
+      }
+    },
+    "FX2": {
+      "enabled": false,
+      "effect": "A-Chorus",
+      "parameters": {
+        "Depth": 50,
+        "Rate": 0.5,
+        "Tone": 50,
+        "Sync": 0,
+        "Stereo": 0
+      }
+    },
+    "DLY": {
+      "enabled": false,
+      "effect": "Analog",
+      "parameters": {
+        "Mix": 13,
+        "Time": 400,
+        "F.Back": 30,
+        "Sync": 0,
+        "Trail": 39,
+        "Tone": 0,
+        "Duck": 0,
+        "Trails": 0
+      }
+    },
+    "RVB": {
+      "enabled": true,
+      "effect": "Plate 2",
+      "parameters": {
+        "Mix": 8,
+        "Decay": 20,
+        "Damp": 60,
+        "High Cut": 0,
+        "Low Cut": 0,
+        "Trails": 0
+      }
+    }
+  },
+  "signalChain": [
+    "NR",
+    "FX1",
+    "DRV",
+    "AMP",
+    "IR",
+    "EQ",
+    "FX2",
+    "DLY",
+    "RVB"
+  ],
+  "footswitch": {
+    "fs1": 0,
+    "fs2": 0
+  },
+  "record": "/////0dUQTYgRlVaWgAAAAAAAAD/ABAAAQAEAAIAAAACAAQACkVNUQAAGAABEAQACgAAAAIQBAAIAAAAAxAEAAIAAAABABAAASAEADcAAAACIAQAeAAAAAIAhgEBMAQAPwEAAAIwCgAAAQIDBAUGBwgJAzAoABsAAAABAAAAIgAAAwQAAAciAAAKNQAAAQAAAAQUAAALDwAADAgAAA8EMEABAABgQQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABhCAAA0QgAASEIAACBBAACAPwAAcEIAAAAAAAAAAAAAvkIAAEhCAACAQQAAAAAAAAAAAAAAAAAAAAAAAAAAAACgQQAAcEIAADRCAACCQgAANEIAAAAAAABIQgAAAAAAAEhCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQMAAAAAAAABAQAAAoEAAAIDAAABIQgAAuEEAAMhCAABIQgAAAD8AAEhCAAAAAAAASEIAAAAAAAAAAAAAAAAAAFBBAADIQwAA8EEAAAAAAAAcQgAAAAAAAAAAAAAAAAAAAEEAAPBBAACgQQAAAAAAAHBCAACUQgAAAAAAAAAAAABIQgAASEIAAEhCAABIQgAASEIAAAAAAAAAAAAAAAADAAgAAAAAAAAAAAA=",
+  "device": "pocketMaster",
+  "fw": "CFW1.5.1",
+  "schema": 2,
+  "scenes": {},
+  "midiPedals": {}
+}

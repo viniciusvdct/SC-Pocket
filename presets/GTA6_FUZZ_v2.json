@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "presetName": "GTA6 FUZZ2",
+  "ampMode": "Normal",
+  "presetVolume": 55,
+  "presetBpm": 120,
+  "modules": {
+    "NR":  {"enabled": true,  "effect": "Gate",       "parameters": {"THRE": 12}},
+    "FX1": {"enabled": true,  "effect": "COMP 1",     "parameters": {"Sustain": 45, "Vol": 50}},
+    "DRV": {"enabled": true,  "effect": "Red Fuzz",   "parameters": {"Fuzz": 75, "Vol": 55}},
+    "AMP": {"enabled": true,  "effect": "Voks 30TB",  "parameters": {"Gain": 40, "Tone Cut": 45, "Vol": 55, "Bass": 45, "Treble": 55, "Char": 0}},
+    "IR":  {"enabled": true,  "effect": "Voks 1x12",  "parameters": {"Vol": 50}},
+    "EQ":  {"enabled": true,  "effect": "Studio EQ",  "parameters": {"Low Cut": 40, "Bass": -1.5, "Mid Freq": 10, "Mid": 2.5, "Q": -15, "Treble": -1.5, "High Cut": 65, "VOL": 50}},
+    "FX2": {"enabled": false, "effect": "BBD Phaser", "parameters": {"Depth": 65, "Rate": 0.5, "Sync": 0}},
+    "DLY": {"enabled": false, "effect": "Tape Echo",  "parameters": {"Mix": 22, "Time": 375, "F.Back": 35, "Age": 45, "Wow": 35, "Tone": -10, "Duck": 25, "Trails": 1}},
+    "RVB": {"enabled": true,  "effect": "Plate 2",    "parameters": {"Mix": 15, "Decay": 45, "Damp": 55, "High Cut": 0, "Low Cut": 60, "Trails": 1}}
+  },
+  "signalChain": ["NR", "FX1", "DRV", "AMP", "IR", "EQ", "FX2", "DLY", "RVB"],
+  "footswitch": {"fs1": 0, "fs2": 0},
+  "device": "pocketMaster",
+  "fw": "CFW1.5.1",
+  "schema": 2,
+  "scenes": {
+    "DRV": {"enabled": true, "SC1": {}, "SC2": {}, "onOff": {"SC2": false}},
+    "AMP": {"enabled": true, "SC1": {"Vol": 60}, "SC2": {"Gain": 30}},
+    "FX2": {"enabled": true, "SC1": {}, "SC2": {}, "onOff": {"SC1": true, "SC2": true}},
+    "DLY": {"enabled": true, "SC1": {}, "SC2": {"Mix": 18}, "onOff": {"SC1": true, "SC2": true}},
+    "RVB": {"enabled": true, "SC1": {"Mix": 25, "Decay": 60}, "SC2": {"Mix": 22}}
+  },
+  "midiPedals": {}
+}
